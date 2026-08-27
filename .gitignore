@@ -1,0 +1,36 @@
+# ESP32-S3 Voice Assistant - Git Ignore
+
+# Secrets and credentials
+include/secrets.h
+.env
+*.key
+*.pem
+
+# Build artifacts
+build/
+.pio/
+.vscode/
+*.elf
+*.bin
+*.hex
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Media (large files)
+*.mp4
+*.mov
+*.avi
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+*.log
